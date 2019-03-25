@@ -3,14 +3,14 @@
 ## quickstart
 1. download and import a unitypackage from [Releases](https://github.com/radiatoryang/bobbin/releases)
 2. in the Unity menu bar, click ``Bobbin > Add URLs and Settings``
-3. in the BobbinSettings in the Unity inspector, click the "Refresh" button in the top-left (see image below) to manually download the example files
-4. in your Unity project, check in ``Assets/Example Files/`` to see the sample Google Doc and Google Sheets that Bobbin downloaded for you
+3. in the BobbinSettings in the Unity inspector, click the "Refresh" button in the top-left (see image below) to force-refresh the example files
+4. in your Unity project, check in ``Assets/Example Files/`` to see the sample Google Doc .TXT and Google Sheets .CSV that Bobbin downloaded for you
 5. for your convenience, maybe enable "Auto-refresh", so that Bobbin will automatically download files every __ seconds
-    - if you want to disable refreshing certain files (because, for example, maybe you made some local changes to the document that you want to preserve) then just uncheck the checkbox, and Bobbin will stop syncing that file
+    - if you want to disable refreshing certain files (because, for example, maybe you made some local changes to the document that you want to preserve) then just uncheck the checkbox, and Bobbin will stop refreshing that file
 
 <br /><img src=https://raw.githubusercontent.com/radiatoryang/bobbin/master/Media/bobbin_screenshot01.png> 
 
-## how to use Bobbin to download Google Docs
+## how to use Bobbin to download a Google Doc as a .txt
 For a version with images, [see this document](https://docs.google.com/document/d/16qV96pKt5sQp49fxx0Y_RHcSb2makAAOBHGxwa__0XU/edit).
 1. Create a Google Doc
 2. Click the “Share” button in the upper-right corner of the Google Docs screen
