@@ -22,7 +22,9 @@ For a version with images, [see this document](https://docs.google.com/document/
 8. Click “Save As...” button and pick somewhere to save it in your Project folder
 9. (Bobbin will now refresh and download your file)
 
-## modding Bobbin for your project
+## for the programmers / under the hood
+- Bobbin has no OAuth login handling, nor write access to documents... it just grabs the contents of the HTTP GET call, and puts the data into a file, and that's it
+- URLs and file bindings are saved in ``Assets/Bobbin/Editor/BobbinSettings.asset``
 - edit ``Assets/Bobbin/Editor/Scripts/BobbinSettings.cs`` to add more file types to the FileType enum
     - (the UnityEditor SavePanel dialog requires a file extension, so this was the best UX I could think of, sorry)
 
