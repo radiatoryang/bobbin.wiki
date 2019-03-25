@@ -6,7 +6,7 @@
 3. in the BobbinSettings in the Unity inspector, click the "Refresh" button in the top-left (see image below) to manually download the example files
 4. in your Unity project, check in ``Assets/Example Files/`` to see the sample Google Doc and Google Sheets that Bobbin downloaded for you
 5. for your convenience, maybe enable "Auto-refresh", so that Bobbin will automatically download files every __ seconds
-    - if you want to disable refreshing certain files (because, for example, you made some local changes to the document that you want to preserve) then just uncheck the checkbox, and Bobbin will stop syncing that file
+    - if you want to disable refreshing certain files (because, for example, maybe you made some local changes to the document that you want to preserve) then just uncheck the checkbox, and Bobbin will stop syncing that file
 
 <br /><img src=https://raw.githubusercontent.com/radiatoryang/bobbin/master/Media/bobbin_screenshot01.png> 
 
@@ -18,7 +18,9 @@ For a version with images, [see this document](https://docs.google.com/document/
 4. Copy the share link, or click “Copy link”. (NOTE: if link sharing is already on, then you could also copy the URL from your browser’s address bar too.)
 5. In the Unity menu bar, click ``Bobbin > Add URLs and Settings``
 6. In the Unity inspector, click “Add New File”
-7. Paste the link from Step 4 into the URL field
+7. Paste the link from Step 4 into the URL textbox
+8. Click “Save As...” button and pick somewhere to save it in your Project folder
+9. (Bobbin will now refresh and download your file)
 
 ## modding Bobbin for your project
 - edit ``Assets/Bobbin/Editor/Scripts/BobbinSettings.cs`` to add more file types to the FileType enum
