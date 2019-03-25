@@ -23,6 +23,8 @@ For a version with images, [see this document](https://docs.google.com/document/
 9. (Bobbin will now refresh and download your file)
 
 ## for the programmers / under the hood
+- no runtime support (yet)
+- no Google Sheets JSON or XML support (yet)
 - Bobbin has no OAuth login handling, nor write access to documents... it just grabs the contents of the HTTP GET call, and puts the data into a file, and that's it
 - URLs and file bindings are saved in ``Assets/Bobbin/Editor/BobbinSettings.asset``
 - edit ``Assets/Bobbin/Editor/Scripts/BobbinSettings.cs`` to add more file types to the FileType enum
