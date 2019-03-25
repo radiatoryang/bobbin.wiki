@@ -3,7 +3,7 @@
 ## quickstart
 1. download and import a unitypackage from [Releases](https://github.com/radiatoryang/bobbin/releases)
 2. in the Unity menu bar, click ``Bobbin > Add URLs and Settings``
-3. in the BobbinSettings in the Unity inspector, click the "Refresh" button at the top to manually download the example files
+3. in the BobbinSettings in the Unity inspector, click the "Refresh" button in the top-left (see image below) to manually download the example files
 4. in your Unity project, check in ``Assets/Example Files/`` to see the sample Google Doc and Google Sheets that Bobbin downloaded for you
 5. for your convenience, maybe enable "Auto-refresh", so that Bobbin will automatically download files every __ seconds
     - if you want to disable refreshing certain files (because, for example, you made some local changes to the document that you want to preserve) then just uncheck the checkbox, and Bobbin will stop syncing that file
