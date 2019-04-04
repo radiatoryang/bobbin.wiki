@@ -32,4 +32,5 @@ For a version with images, [see this document](https://docs.google.com/document/
 
 ## ok but seriously why is this called Bobbin
 - my name is Robert
-- ["A bobbin is a spindle or cylinder, with or without flanges, on which wire, yarn, thread or film is wound"](https://en.wikipedia.org/wiki/Bobbin)
+- [_"A bobbin is a spindle or cylinder, with or without flanges, on which wire, yarn, thread or film is wound"_](https://en.wikipedia.org/wiki/Bobbin)
+- _"The term 'bobbins' also appears in northern English slang, meaning 'rubbish', i.e. something worthless or incorrect."_
